@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="googlebot" content="noindex,nofollow">
+<meta name="theme-color" content="#0A1020">
+<title>معرفة — معاينة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Noto+Kufi+Arabic:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0A1020; --navy2:#0E1830; --card:#121C31; --line:rgba(212,175,55,.18);
+    --gold:#D9B45B; --gold2:#F0D9A0; --txt:#F4F6FA; --muted:#9AA8BE;
+    --r:18px;
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:
+      radial-gradient(1200px 600px at 85% -10%, rgba(212,175,55,.10), transparent 60%),
+      radial-gradient(900px 500px at 0% 10%, rgba(60,90,170,.16), transparent 60%),
+      linear-gradient(180deg,var(--navy) 0%, var(--navy2) 100%);
+    color:var(--txt); font-family:"Cairo",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+    min-height:100vh; line-height:1.6;
+  }
+  .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+  header.site{padding:34px 0 22px;text-align:center;position:relative}
+  header.site:after{content:"";display:block;width:64px;height:2px;margin:18px auto 0;
+    background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.7}
+  .brand{
+    font-family:"Noto Kufi Arabic","Cairo",sans-serif; font-weight:800; letter-spacing:.5px;
+    font-size:34px; margin:0; line-height:1.25;
+    background:linear-gradient(180deg,var(--gold2),var(--gold) 65%,#B8912F);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+    filter:drop-shadow(0 2px 10px rgba(212,175,55,.18));
+  }
+  .tagline{margin:8px 0 0;color:var(--muted);font-size:13.5px}
+  section.block{margin:26px 0 34px}
+  .sechead{display:flex;align-items:center;gap:10px;margin:0 0 14px}
+  .sechead h2{
+    font-family:"Noto Kufi Arabic","Cairo",sans-serif; font-weight:600;
+    font-size:17px; margin:0; color:var(--txt);
+  }
+  .count{
+    font-size:12.5px; color:var(--gold); border:1px solid var(--line);
+    background:rgba(212,175,55,.07); border-radius:999px; padding:2px 11px; white-space:nowrap;
+  }
+  /* الرقم أكبر وأتقل عشان «٥» ما تتقريش «٠» على الموبايل */
+  .count b{font-weight:800; font-size:15px; letter-spacing:.5px; margin-inline-end:3px}
+  .sechead .rule{flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+  .grid{display:grid;gap:16px;grid-template-columns:1fr}
+  @media(min-width:700px){ .grid{grid-template-columns:1fr 1fr} }
+  @media(min-width:1000px){ .grid{grid-template-columns:1fr 1fr 1fr} }
+
+  .card{
+    position:relative;
+    background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015)),var(--card);
+    border:1px solid rgba(255,255,255,.07); border-radius:var(--r); overflow:hidden;
+    box-shadow:0 10px 26px rgba(0,0,0,.35), 0 1px 0 rgba(255,255,255,.04) inset;
+    transition:transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+    cursor:pointer;
+  }
+  .card:active{transform:scale(.995)}
+  @media(hover:hover){
+    .card:hover{transform:translateY(-3px); box-shadow:0 16px 34px rgba(0,0,0,.45); border-color:rgba(212,175,55,.35)}
+  }
+  .media{position:relative;background:#060B16;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .media.video{aspect-ratio:16/9}
+  .media.image{aspect-ratio:4/3;padding:8px}
+  .media.image img{cursor:zoom-in}
+  .media.image img{width:100%;height:100%;object-fit:contain}
+  .media video{width:100%;height:100%;object-fit:contain;background:#000;display:block}
+  .play{
+    position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+    background:linear-gradient(180deg,rgba(6,11,22,.05),rgba(6,11,22,.45));
+    border:0; padding:0; cursor:pointer;
+  }
+  .play span{
+    width:56px;height:56px;border-radius:50%;display:grid;place-items:center;
+    background:rgba(10,16,32,.62); border:1px solid rgba(240,217,160,.55);
+    box-shadow:0 6px 18px rgba(0,0,0,.45); backdrop-filter:blur(2px);
+  }
+  .play svg{width:22px;height:22px;margin-inline-start:3px;fill:var(--gold2)}
+  .card.is-playing .play{display:none}
+  .cap{padding:11px 14px 13px;display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+  .cap b{font-weight:600;font-size:13.5px;color:var(--txt);word-break:break-word;flex:1;min-width:0}
+  .capmeta{display:flex;align-items:center;gap:8px;flex:0 0 auto}
+  a.dl{
+    display:inline-flex;align-items:center;gap:5px;min-height:32px;padding:4px 11px;
+    font-size:12px;font-weight:600;color:var(--gold2);text-decoration:none;line-height:1;
+    border:1px solid rgba(212,175,55,.45);border-radius:999px;background:rgba(212,175,55,.10);
+  }
+  a.dl:active{background:rgba(212,175,55,.22)}
+  a.dl svg{width:13px;height:13px;fill:currentColor;flex:0 0 auto}
+  .newbadge{
+    position:absolute; top:10px; inset-inline-start:10px; z-index:3;
+    font-size:11px; font-weight:700; letter-spacing:.2px; color:#1A1405;
+    background:linear-gradient(180deg,var(--gold2),var(--gold)); border-radius:999px;
+    padding:4px 10px; box-shadow:0 4px 12px rgba(0,0,0,.35);
+  }
+  .cap time{font-size:11.5px;color:var(--gold);white-space:nowrap;opacity:.85}
+  .media.audio{aspect-ratio:auto;padding:16px 14px;background:#0C1526}
+  .media.audio audio{width:100%}
+  .empty{
+    color:var(--muted);font-size:13px;text-align:center;padding:26px 12px;
+    border:1px dashed rgba(255,255,255,.10); border-radius:var(--r); background:rgba(255,255,255,.015);
+  }
+  footer.site{padding:8px 0 46px;text-align:center;color:#5C6A80;font-size:11.5px}
+
+  /* المحتوى ظاهر ١٠٠٪ افتراضيًا. الحركة تحسين اختياري بس، وبتشتغل لما JS يضيف .anim */
+  html.anim .reveal{opacity:0; transform:translateY(10px)}
+  html.anim .reveal.in{opacity:1; transform:none; transition:opacity .45s ease, transform .45s ease}
+  @media(prefers-reduced-motion:reduce){
+    html.anim .reveal{opacity:1;transform:none;transition:none}
+    .card{transition:none}
+    html{scroll-behavior:auto}
+  }
+</style>
+<link rel="canonical" href="https://maarefa9000.github.io/preview-7k3m9/">
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <h1 class="brand">معرفة</h1>
+    <p class="tagline">صفحة معاينة خاصة — الأحدث فوق</p>
+  </header>
+
+  <main>
+    <section class="block">
+      <div class="sechead"><h2>فيديوهات</h2><span class="count" id="c-video">—</span><span class="rule"></span></div>
+      <div class="grid" id="videos"></div>
+    </section>
+    <section class="block">
+      <div class="sechead"><h2>صور</h2><span class="count" id="c-image">—</span><span class="rule"></span></div>
+      <div class="grid" id="images"></div>
+    </section>
+    <section class="block">
+      <div class="sechead"><h2>صوت</h2><span class="count" id="c-audio">—</span><span class="rule"></span></div>
+      <div class="grid" id="audios"></div>
+    </section>
+  </main>
+  <footer class="site" id="stamp"></footer>
+</div>
+
+<script>
+(function(){
+  var boxes = { video:document.getElementById('videos'), image:document.getElementById('images'), audio:document.getElementById('audios') };
+  var counts = { video:document.getElementById('c-video'), image:document.getElementById('c-image'), audio:document.getElementById('c-audio') };
+  var stamp = document.getElementById('stamp');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var labels = { video:'فيديو', image:'صورة', audio:'صوت', manyVideo:'فيديوهات', manyImage:'صور', manyAudio:'ملفات صوت' };
+  // أرقام لاتينية عادية: ٥ العربي الهندي بيتقري ٠ على الموبايل
+  function ar(n){ return String(n); }
+  var MONTHS = ['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+  function niceDate(it){
+    var raw = it.date || '';
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(raw);
+    if(!m) return raw;
+    var y = +m[1], mo = +m[2], d = +m[3];
+    var nowY = new Date().getFullYear();
+    return ar(d) + ' ' + MONTHS[mo-1] + (y !== nowY ? ' ' + ar(y) : '');
+  }
+  // الشارة بتظهر بس للعناصر اللي added_at بتاعها خلال آخر ٢٤ ساعة. مفيش added_at = مفيش شارة.
+  function isNew(it){
+    var raw = it.added_at || it.added || '';
+    if(!raw) return false;
+    var t = Date.parse(raw);
+    if(isNaN(t)) return false;
+    var age = Date.now() - t;
+    return age >= 0 && age < 24*60*60*1000;
+  }
+  function el(t,c){ var e=document.createElement(t); if(c) e.className=c; return e; }
+  function kind(it){
+    var f=(it.file||'').toLowerCase(), t=(it.type||'').toLowerCase();
+    if(t==='audio'||/\.(mp3|wav|m4a|ogg|oga|aac)$/.test(f)) return 'audio';
+    if(t==='video'||/\.(mp4|webm|mov|m4v)$/.test(f)) return 'video';
+    return 'image';
+  }
+  function card(it,k){
+    var c = el('div','card reveal');
+    if(isNew(it)){ var nb = el('span','newbadge'); nb.textContent = 'جديد'; c.appendChild(nb); }
+    if(k==='video'){
+      var media = el('div','media video');
+      var v = el('video');
+      v.src = it.file; v.playsInline = true; v.setAttribute('playsinline','');
+      v.setAttribute('webkit-playsinline',''); v.preload = 'metadata'; v.controls = false;
+      if(it.poster) v.poster = it.poster;
+      if(it.poster){
+        var probe = new Image();
+        probe.onload = function(){
+          var r = probe.naturalWidth / probe.naturalHeight;
+          if(r && r < 1.05){ media.style.aspectRatio = '4 / 5'; }
+        };
+        probe.src = it.poster;
+      }
+      var btn = el('button','play'); btn.type='button'; btn.setAttribute('aria-label','تشغيل ' + (it.caption||''));
+      btn.innerHTML = '<span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>';
+      btn.addEventListener('click', function(ev){
+        ev.stopPropagation();
+        v.controls = true;
+        c.classList.add('is-playing');
+        var p = v.play();
+        if(p && p.catch) p.catch(function(){});
+      });
+      v.addEventListener('pause', function(){ if(!v.ended && v.currentTime===0){ c.classList.remove('is-playing'); v.controls=false; } });
+      media.appendChild(v); media.appendChild(btn); c.appendChild(media);
+    } else if(k==='audio'){
+      var mediaA = el('div','media audio');
+      var a = el('audio');
+      a.src = it.file; a.controls = true; a.preload='metadata';
+      a.setAttribute('playsinline',''); a.setAttribute('webkit-playsinline','');
+      mediaA.appendChild(a); c.appendChild(mediaA);
+    } else {
+      var mediaI = el('div','media image');
+      var img = el('img');
+      img.src = it.file; img.alt = it.caption || ''; img.loading='lazy'; img.decoding='async';
+      mediaI.appendChild(img); c.appendChild(mediaI);
+      c.addEventListener('click', function(){ window.open(it.file, '_blank', 'noopener'); });
+    }
+    var cap = el('div','cap');
+    var b = el('b'); b.textContent = it.caption || it.file;
+    var meta = el('div','capmeta');
+    var t = el('time'); t.textContent = niceDate(it);
+    meta.appendChild(t);
+    if(k==='video'){
+      // لينك تحميل الملف الأصلي من غير ما يفتح تاب جديد ولا يشغّل الفيديو
+      var dl = el('a','dl');
+      dl.href = it.file;
+      dl.setAttribute('download', it.file.split('/').pop());
+      dl.setAttribute('aria-label', 'تحميل ' + (it.caption || it.file));
+      dl.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v10.5l3.8-3.8 1.4 1.4L12 16.5 6.8 11.1l1.4-1.4L12 13.5V3zM5 19h14v2H5z"/></svg><span>تحميل</span>';
+      dl.addEventListener('click', function(ev){ ev.stopPropagation(); });
+      meta.appendChild(dl);
+    }
+    cap.appendChild(b); cap.appendChild(meta); c.appendChild(cap);
+    return c;
+  }
+  function fill(k, list, emptyText){
+    var box = boxes[k]; box.innerHTML='';
+    if(list.length){
+      counts[k].innerHTML = '<b>' + ar(list.length) + '</b>' + (list.length===1?labels[k]:(k==='video'?labels.manyVideo:k==='image'?labels.manyImage:labels.manyAudio));
+    } else {
+      counts[k].textContent = '0 ' + (k==='video'?'فيديو':k==='image'?'صورة':'صوت');
+    }
+    if(!list.length){
+      var e = el('div','empty'); e.textContent = emptyText; box.appendChild(e); return;
+    }
+    list.map(function(it,i){ return {it:it, i:i}; })
+        .sort(function(a,b){
+          var da=a.it.date||'', db=b.it.date||'';
+          if(da!==db) return db.localeCompare(da);
+          return a.i-b.i;
+        })
+        .forEach(function(o){ box.appendChild(card(o.it,k)); });
+  }
+  function showAll(){ document.querySelectorAll('.reveal').forEach(function(n){ n.classList.add('in'); }); }
+  function reveal(){
+    var nodes = document.querySelectorAll('.reveal');
+    if(reduce || !('IntersectionObserver' in window)){ showAll(); return; }
+    document.documentElement.classList.add('anim');
+    // أمان: لو أي حاجة عطلت الملاحظ، كل حاجة تبان خلاص
+    setTimeout(showAll, 1500);
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, {rootMargin:'40px 0px'});
+    nodes.forEach(function(n){ io.observe(n); });
+  }
+  function load(tries){
+    return fetch('manifest.json?t=' + Date.now(), {cache:'no-store'})
+      .then(function(r){ if(!r.ok) throw new Error('manifest ' + r.status); return r.json(); })
+      .catch(function(err){
+        if(tries > 0){ return new Promise(function(res){ setTimeout(res, 800); }).then(function(){ return load(tries - 1); }); }
+        throw err;
+      });
+  }
+  load(2)
+    .then(function(data){
+      var items = (data && data.items) || [];
+      fill('video', items.filter(function(i){return kind(i)==='video';}), 'مفيش فيديوهات لسه.');
+      fill('image', items.filter(function(i){return kind(i)==='image';}), 'مفيش صور لسه.');
+      fill('audio', items.filter(function(i){return kind(i)==='audio';}), 'مفيش ملفات صوت لسه.');
+      if(data.updated) stamp.textContent = 'آخر تحديث: ' + data.updated;
+      reveal();
+    })
+    .catch(function(){
+      // العدّادات تفضل «—» عشان ما نقولش صفر بالغلط
+      var m = {video:'مش قادر أحمّل القائمة، جرّب تحديث الصفحة.', image:'مش قادر أحمّل القائمة، جرّب تحديث الصفحة.', audio:'مش قادر أحمّل القائمة، جرّب تحديث الصفحة.'};
+      ['video','image','audio'].forEach(function(k){ var e = el('div','empty'); e.textContent = m[k]; boxes[k].innerHTML=''; boxes[k].appendChild(e); });
+      showAll();
+    });
+})();
+</script>
+<script src="/track.js" defer></script>
+</body>
+</html>

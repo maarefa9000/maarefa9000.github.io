@@ -1,0 +1,172 @@
+{
+  "updated": "2026-12-14",
+  "note": "عنصر واحد لكل سطر. file = مسار الملف جوه مجلد المعاينة، type = image / video / audio، caption = السطر اللي يظهر تحت (بالعربي)، date = YYYY-MM-DD (تاريخ الظهور)، added_at = تاريخ ووقت الإضافة بالكامل (بيتحكم في شارة «جديد» لآخر ٢٤ ساعة)، poster = صورة مصغّرة للفيديو (اختياري).",
+  "items": [
+    {
+      "file": "media/ramadan-4-meals.png",
+      "type": "image",
+      "caption": "بلانر رمضان ٢٠٢٧ — صفحة الوجبات",
+      "date": "2026-12-14",
+      "added_at": "2026-12-14T07:50:00"
+    },
+    {
+      "file": "media/ramadan-3-khatma.png",
+      "type": "image",
+      "caption": "بلانر رمضان ٢٠٢٧ — خطة ختم القرآن",
+      "date": "2026-12-14",
+      "added_at": "2026-12-14T07:50:00"
+    },
+    {
+      "file": "media/ramadan-2-day.png",
+      "type": "image",
+      "caption": "بلانر رمضان ٢٠٢٧ — صفحة اليوم",
+      "date": "2026-12-14",
+      "added_at": "2026-12-14T07:50:00"
+    },
+    {
+      "file": "media/ramadan-1-cover.png",
+      "type": "image",
+      "caption": "بلانر رمضان ٢٠٢٧ — الغلاف",
+      "date": "2026-12-14",
+      "added_at": "2026-12-14T07:50:00"
+    },
+    {
+      "file": "media/nb-1.png",
+      "type": "image",
+      "caption": "غلاف بلانر ٢٠٢٧ — نسخة No Bleed الجديدة: ١٢٫٣٢٢ × ٩ بوصة (٨٨٧٫١٨٤ × ٦٤٨ نقطة)، وكل العناصر جوّه هامش ٠٫٢٥ بوصة",
+      "date": "2026-12-14",
+      "added_at": "2026-12-14T13:32:46"
+    },
+    {
+      "file": "media/inside-vector.png",
+      "type": "image",
+      "caption": "حزمة الفيكتور — صورة «إيه اللي جوّاها» على كارت المتجر",
+      "date": "2026-12-14",
+      "added_at": "2026-12-14T08:03:38"
+    },
+    {
+      "file": "media/inside-planner-en.png",
+      "type": "image",
+      "caption": "2027 Planner English — صورة «إيه اللي جوّاها» على كارت المتجر",
+      "date": "2026-12-14",
+      "added_at": "2026-12-14T08:03:36"
+    },
+    {
+      "file": "media/inside-agenda-ar.png",
+      "type": "image",
+      "caption": "أجندة ٢٠٢٧ عربي — صورة «إيه اللي جوّاها» على كارت المتجر",
+      "date": "2026-12-14",
+      "added_at": "2026-12-14T08:03:34"
+    },
+    {
+      "file": "media/greeting-poster.png",
+      "type": "image",
+      "caption": "بوستر تحية شخصية",
+      "date": "2026-12-14",
+      "added_at": "2026-12-13T06:00:00"
+    },
+    {
+      "file": "media/gig-translation.png",
+      "type": "image",
+      "caption": "جيج فايفر — ترجمة",
+      "date": "2026-12-14",
+      "added_at": "2026-12-13T06:00:00"
+    },
+    {
+      "file": "media/gig-greeting.png",
+      "type": "image",
+      "caption": "جيج فايفر — فيديو تحية",
+      "date": "2026-12-14",
+      "added_at": "2026-12-13T06:00:00"
+    },
+    {
+      "file": "media/gig-cv.png",
+      "type": "image",
+      "caption": "جيج فايفر — سيرة ذاتية ATS",
+      "date": "2026-12-14",
+      "added_at": "2026-12-13T06:00:00"
+    },
+    {
+      "file": "media/cov2-full.png",
+      "type": "image",
+      "caption": "غلاف بلانر ٢٠٢٧ مقاس ٦×٩ — النسخة المعدّلة بعد رفض أمازون: الخلفية صورة كاملة، وكل النصوص جوّه المساحة الآمنة، وخانة باركود ٢×١٫٥ بوصة فاضية",
+      "date": "2026-12-14",
+      "added_at": "2026-12-14T13:31:51"
+    },
+    {
+      "file": "media/bl-pair.png",
+      "type": "image",
+      "caption": "المتن بنسخة البليد: صفحة العنوان بقت كحلي لآخر الصفحة، والمحتوى مزحوز ٠٫١٢٥ بوصة من كل حرف — ٦٫٢٥ × ٩٫٢٥ بوصة، ١٤٣ صفحة",
+      "date": "2026-12-14",
+      "added_at": "2026-12-14T13:33:55"
+    },
+    {
+      "file": "media/4-week-spread-010.png",
+      "type": "image",
+      "caption": "أجندة ٢٠٢٧ — صفحة الأسبوع",
+      "date": "2026-12-14",
+      "added_at": "2026-12-14T08:30:50"
+    },
+    {
+      "file": "media/3-month-page-009.png",
+      "type": "image",
+      "caption": "أجندة ٢٠٢٧ — صفحة الشهر (يناير)",
+      "date": "2026-12-14",
+      "added_at": "2026-12-14T08:30:48"
+    },
+    {
+      "file": "media/2-year-map-004.png",
+      "type": "image",
+      "caption": "أجندة ٢٠٢٧ — خريطة السنة",
+      "date": "2026-12-14",
+      "added_at": "2026-12-14T08:30:46"
+    },
+    {
+      "file": "media/1-cover-001.png",
+      "type": "image",
+      "caption": "أجندة ٢٠٢٧ — الغلاف (صورة معاينة للإنستجرام)",
+      "date": "2026-12-14",
+      "added_at": "2026-12-14T08:30:43"
+    },
+    {
+      "file": "media/showreel.mp4",
+      "type": "video",
+      "caption": "ريل إعلاني",
+      "date": "2026-12-13",
+      "poster": "media/poster-showreel.jpg",
+      "added_at": "2026-12-13T06:00:00"
+    },
+    {
+      "file": "media/perfume.mp4",
+      "type": "video",
+      "caption": "عطور",
+      "date": "2026-12-13",
+      "poster": "media/poster-perfume.jpg",
+      "added_at": "2026-12-13T06:00:00"
+    },
+    {
+      "file": "media/grill.mp4",
+      "type": "video",
+      "caption": "مشويات",
+      "date": "2026-12-13",
+      "poster": "media/poster-grill.jpg",
+      "added_at": "2026-12-13T06:00:00"
+    },
+    {
+      "file": "media/cloth.mp4",
+      "type": "video",
+      "caption": "ملابس",
+      "date": "2026-12-13",
+      "poster": "media/poster-cloth.jpg",
+      "added_at": "2026-12-13T06:00:00"
+    },
+    {
+      "file": "media/clinic.mp4",
+      "type": "video",
+      "caption": "عيادة",
+      "date": "2026-12-13",
+      "poster": "media/poster-clinic.jpg",
+      "added_at": "2026-12-13T06:00:00"
+    }
+  ]
+}

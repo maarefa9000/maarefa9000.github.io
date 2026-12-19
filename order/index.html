@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="ar-EG" dir="rtl">
+<head>
+<link rel="canonical" href="https://maarefa9000.github.io/order/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="اطلب نسخ رقمية أو ترخيص طباعة وتوزيع لأجندة معرفة ٢٠٢٧ وبلانر رمضان — السعر بيتحسب تلقائيًا ويظهر قبل الدفع.">
+<meta name="theme-color" content="#0a4f49">
+<title>اطلب نسخ أو ترخيص طباعة — أجندة ٢٠٢٧ وبلانر رمضان | معرفة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+ --teal:#0f6f66;--teal-dark:#0a4f49;--teal-deep:#073c38;--teal-soft:#e6f2f0;
+ --ink:#0d1b22;--body:#3c4b55;--muted:#6d7d88;--sand:#f7f4ee;--cream:#fffdf8;
+ --gold:#c98a2e;--gold-soft:#f3e2c4;--white:#fff;
+ --r-lg:26px;--r:18px;--r-sm:12px;
+ --shadow-sm:0 4px 16px rgba(13,27,34,.07);
+ --shadow:0 18px 46px rgba(13,27,34,.10);
+ --max:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'Cairo',system-ui,Tahoma,Arial,sans-serif;font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:var(--teal-dark)}
+.wrap{width:min(var(--max),100% - 36px);margin-inline:auto}
+h1,h2,h3{margin:0;line-height:1.28;font-weight:900;letter-spacing:-.2px}
+p{margin:0}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:800;color:var(--gold);letter-spacing:.4px}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--gold);display:inline-block}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;cursor:pointer;font-family:inherit;font-weight:800;font-size:16px;padding:14px 26px;border-radius:999px;text-decoration:none;transition:transform .18s ease,box-shadow .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:linear-gradient(180deg,#e2bd63,var(--gold));color:#20180a;box-shadow:0 12px 26px rgba(201,138,46,.30)}
+.btn-teal{background:var(--teal-dark);color:#fff;box-shadow:0 12px 26px rgba(10,79,73,.22)}
+.btn-light{background:#fff;color:var(--teal-dark);box-shadow:var(--shadow-sm);border:1.5px solid rgba(10,79,73,.18)}
+.btn[disabled]{opacity:.55;cursor:not-allowed;transform:none}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+.top{position:sticky;top:0;z-index:60;background:rgba(7,60,56,.9);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.10)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:900;font-size:19px}
+.brand .dot{width:34px;height:34px;border-radius:11px;background:linear-gradient(145deg,#e2bd63,var(--gold));display:grid;place-items:center;color:#20180a;font-size:17px}
+.brand span{display:block;font-size:11px;font-weight:700;color:#a9cfc9;letter-spacing:1.4px;margin-top:-4px}
+.top .btn{padding:10px 20px;font-size:15px}
+@media(max-width:560px){.top .btn{display:none}}
+
+.hero{background:radial-gradient(90% 80% at 85% 0%,#12736a 0%,transparent 62%),linear-gradient(160deg,var(--teal-deep),#0b4b46);color:#fff;padding:32px 0 38px}
+.hero h1{font-size:clamp(25px,4.4vw,38px);color:#fff;margin:10px 0 12px}
+.hero p{color:#c9e3df;max-width:700px}
+.hero .eyebrow{color:var(--gold-soft)}
+.hero .eyebrow::before{background:var(--gold-soft)}
+
+section{padding:30px 0}
+.card{background:#fff;border:1px solid #ece6d8;border-radius:var(--r-lg);box-shadow:var(--shadow);padding:22px}
+.card + .card{margin-top:16px}
+.step-h{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.step-h i{width:34px;height:34px;flex:0 0 34px;border-radius:11px;background:var(--teal-soft);color:var(--teal-dark);display:grid;place-items:center;font-style:normal;font-weight:900;font-size:16px}
+.step-h h2{font-size:clamp(19px,2.6vw,23px)}
+.step-h small{display:block;font-size:13px;font-weight:700;color:var(--muted);letter-spacing:.2px}
+
+.opts{display:grid;gap:10px;grid-template-columns:1fr}
+@media(min-width:720px){.opts.three{grid-template-columns:repeat(3,1fr)}.opts.two{grid-template-columns:repeat(2,1fr)}}
+.opt{position:relative;display:block;border:1.5px solid #e6e0d2;border-radius:var(--r);padding:14px 16px;cursor:pointer;background:#fff;transition:border-color .16s ease,box-shadow .16s ease,background .16s ease}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt b{display:block;font-size:16.5px;color:var(--ink)}
+.opt span{display:block;font-size:13.5px;color:var(--muted);font-weight:700;line-height:1.6}
+.opt:hover{border-color:#cdbf9e}
+.opt.sel{border-color:var(--teal);background:#f3faf8;box-shadow:0 0 0 3px rgba(15,111,102,.10)}
+.opt.sel b{color:var(--teal-dark)}
+
+.row{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:720px){.row.two{grid-template-columns:1fr 1fr}}
+label.f{display:block;font-size:14px;font-weight:800;color:var(--ink);margin-bottom:6px}
+input[type=text],input[type=email],input[type=number],select{width:100%;font-family:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #ddd6c6;border-radius:var(--r-sm);background:#fff;color:var(--ink)}
+input::placeholder{color:#a9b3b9}
+.hint{font-size:13px;color:var(--muted);margin-top:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips button{font-family:inherit;font-size:14px;font-weight:800;padding:9px 15px;border-radius:999px;border:1.5px solid #ded7c7;background:#fff;color:var(--body);cursor:pointer;line-height:1.4}
+.chips button small{display:block;font-size:11.5px;font-weight:700;color:var(--muted)}
+.chips button.on{border-color:var(--teal);background:var(--teal-soft);color:var(--teal-dark)}
+.chips button.on small{color:var(--teal)}
+
+.sum{background:linear-gradient(150deg,#0b4b46,#073c38);color:#fff;border-radius:var(--r-lg);padding:22px;box-shadow:0 18px 40px rgba(7,60,56,.24)}
+.sum h3{color:#fff;font-size:19px;margin-bottom:12px}
+.sum .line{display:flex;justify-content:space-between;gap:10px;font-size:15.5px;padding:7px 0;color:#d8ece8;border-bottom:1px dashed rgba(255,255,255,.14)}
+.sum .line b{color:#fff;text-align:left}
+.sum .total{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.22)}
+.sum .total span{font-size:15px;color:#b9dcd6;font-weight:800}
+.sum .total strong{font-size:clamp(26px,5vw,34px);color:#f6dda6;letter-spacing:-.5px}
+.sum .save{margin-top:8px;font-size:14px;color:#9ed3cb;font-weight:800}
+.sum .warn{margin-top:14px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:12px 14px;font-size:14px;color:#eaf6f3}
+
+.paygrid{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:820px){.paygrid{grid-template-columns:repeat(3,1fr)}}
+.paygrid>*{min-width:0}
+.paycard{border:1px solid #e6e0d2;border-radius:var(--r);padding:16px;background:#fff;min-width:0}
+.paycard h4{margin:0 0 6px;font-size:16px;display:flex;align-items:center;gap:9px;color:var(--ink);font-weight:900}
+.paycard h4 i{width:30px;height:30px;border-radius:9px;background:var(--teal-soft);color:var(--teal-dark);display:grid;place-items:center;font-style:normal;font-size:12.5px;font-weight:900}
+.paycard p{font-size:14px;color:var(--body)}
+.paycard .act{margin:10px 0 8px}
+.mono{display:flex;align-items:center;gap:8px;background:#f7f4ee;border:1px solid #e6e0d2;border-radius:10px;padding:8px 10px;font-size:13.5px;font-weight:700;color:#0d1b22;min-width:0;max-width:100%}
+.mono span{flex:1 1 auto;min-width:0;direction:ltr;text-align:left;font-family:ui-monospace,Menlo,Consolas,monospace;white-space:nowrap;overflow-x:auto;overflow-y:hidden}
+.mono button{font-family:inherit;font-size:12.5px;font-weight:800;border:0;background:var(--teal-dark);color:#fff;border-radius:999px;padding:5px 12px;cursor:pointer;flex:0 0 auto}
+@media(max-width:430px){.mono{flex-direction:column;align-items:stretch;gap:8px}.mono span{text-align:center}.mono button{width:100%}}
+.reveal-box{display:none;margin-top:6px}
+.reveal-box.show{display:block}
+
+.terms{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.terms li{position:relative;padding-inline-start:26px;font-size:15px;color:var(--body)}
+.terms li::before{content:"";position:absolute;inset-inline-start:0;top:9px;width:9px;height:9px;border-radius:50%;background:var(--gold)}
+.foot{background:var(--teal-deep);color:#9fb0ba;text-align:center;padding:22px 0;font-size:13.5px;margin-top:10px}
+.foot a{color:#cfe4e0}
+.err{color:#b3261e;font-size:13.5px;font-weight:800;margin-top:6px;display:none}
+.err.show{display:block}
+.mailbox{margin-top:14px;display:none}
+.mailbox.show{display:block}
+.mailbox .mono{margin-bottom:8px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.note{border:1px dashed #d8cfb8;border-radius:14px;background:#fdfbf6;padding:12px 14px;font-size:14px;color:#5a4a2a;margin-top:12px}
+</style>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="معرفة">
+<meta property="og:title" content="اطلب نسخ أو ترخيص طباعة — أجندة ٢٠٢٧ وبلانر رمضان | معرفة">
+<meta property="og:description" content="اطلب نسخ رقمية أو ترخيص طباعة وتوزيع لأجندة معرفة ٢٠٢٧ وبلانر رمضان — السعر بيتحسب تلقائيًا ويظهر قبل الدفع.">
+<meta property="og:url" content="https://maarefa9000.github.io/order/">
+<meta property="og:image" content="https://maarefa9000.github.io/agenda/pages/cover.webp">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/buy/"><span class="dot">م</span><span style="display:block">معرفة<span>MAAREFA STORE</span></span></a>
+    <a class="btn btn-primary" href="/buy/">صفحة المنتجات</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <span class="eyebrow">للمكتبات والمتاجر والشركات</span>
+    <h1>اطلب نسخ أو ترخيص طباعة</h1>
+    <p>اختار نوع الطلب والمنتج والكمية والبلد، والسعر النهائي يظهر لوحده قبل أي دفع. بعد تأكيد التحويل بيوصلك الملف مختوم برقم الطلب واسمك، ومعاه الترخيص لو طلبت ترخيص طباعة.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+
+    <div class="card">
+      <div class="step-h"><i>١</i><div><h2>نوع الطلب</h2><small>السعر بيتحسب من الجدول الخاص بكل نوع</small></div></div>
+      <div class="opts two" id="otypes">
+        <label class="opt sel" data-id="digital">
+          <input type="radio" name="otype" value="digital" checked>
+          <b>نسخ رقمية</b>
+          <span>ملف PDF للاستخدام الشخصي أو للشركة، نسخة واحدة بسعر النسخة، بيوصلك على الإيميل بعد تأكيد الدفع. للكميات وللطباعة شوف <a href="/print-license/">ترخيص الطباعة</a>.</span>
+        </label>
+        <label class="opt" data-id="license">
+          <input type="radio" name="otype" value="license">
+          <b>ترخيص طباعة وتوزيع</b>
+          <span>للمكتبات والمطابع: تطبع وتبيع نسخ مطبوعة، بترخيص باسمك غير حصري لمدة ١٢ شهر.</span>
+        </label>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="step-h"><i>٢</i><div><h2>المنتج والبلد</h2><small>المنتج اللي هتاخده، والسعر حسب بلدك</small></div></div>
+      <div class="opts three" id="products">
+        <label class="opt sel" data-id="agenda">
+          <input type="radio" name="product" value="agenda" checked>
+          <b>أجندة معرفة ٢٠٢٧</b>
+          <span>١٤٢ صفحة · A4</span>
+        </label>
+        <label class="opt" data-id="ramadan">
+          <input type="radio" name="product" value="ramadan">
+          <b>بلانر رمضان ٢٠٢٧</b>
+          <span>٤١ صفحة · A4</span>
+        </label>
+        <label class="opt" data-id="bundle">
+          <input type="radio" name="product" value="bundle">
+          <b>الباقة — الاتنين مع بعض</b>
+          <span>الأجندة ١٤٢ + بلانر رمضان ٤١ صفحة</span>
+        </label>
+      </div>
+      <div class="row two" style="margin-top:16px">
+        <div>
+          <label class="f" for="region">البلد / المنطقة</label>
+          <select id="region">
+            <option value="eg">مصر — السعر بالجنيه</option>
+            <option value="arab">دولة عربية — السعر بالدولار</option>
+            <option value="intl">بره الدول العربية — السعر بالدولار</option>
+          </select>
+        </div>
+        <div id="countryWrap" style="display:none">
+          <label class="f" for="country">اسم البلد (بيتكتب على الترخيص)</label>
+          <input type="text" id="country" placeholder="مثال: السعودية">
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="step-h"><i>٣</i><div><h2>الكمية</h2><small id="qtyHint">نسخة واحدة في الطلب الرقمي · الكميات في باقات الترخيص</small></div></div>
+      <div id="digitalBox">
+        <p class="hint" style="margin:0">المنتج الرقمي بيتباع <b>نسخة واحدة</b> بسعر النسخة، والملف بيوصلك على الإيميل بعد تأكيد الدفع.</p>
+        <p class="hint" style="margin:8px 0 0">محتاج ترخيص لمجموعة أو مدرسة أو مطبعة؟ شوف <a href="/print-license/">صفحة الترخيص</a>.</p>
+        <input type="hidden" id="qty" value="1">
+        <div class="chips" id="qchips" style="display:none"></div>
+      </div>
+      <div id="tierBox" style="display:none">
+        <label class="f">باقة الترخيص</label>
+        <div class="chips" id="tchips"></div>
+        <p class="hint" id="tierNote"></p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="step-h"><i>٤</i><div><h2>السعر النهائي</h2><small>بيتحسب من الجدول المعتمد، ومفيش رسوم إضافية</small></div></div>
+      <div class="sum">
+        <h3>ملخص الطلب</h3>
+        <div class="line"><span>نوع الطلب</span><b id="sType">نسخ رقمية</b></div>
+        <div class="line"><span>المنتج</span><b id="sProduct">أجندة معرفة ٢٠٢٧</b></div>
+        <div class="line"><span>سعر النسخة قبل الخصم</span><b id="sUnit">—</b></div>
+        <div class="line"><span>الخصم</span><b id="sDisc">—</b></div>
+        <div class="line"><span>سعر النسخة بعد الخصم</span><b id="sUnitAfter">—</b></div>
+        <div class="line"><span>عدد النسخ</span><b id="sQty">—</b></div>
+        <div class="total"><span>الإجمالي</span><strong id="sTotal">—</strong></div>
+        <div class="save" id="sSave"></div>
+        <div class="warn" id="sWarn" style="display:none"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="step-h"><i>٥</i><div><h2>البيانات اللي على الملف والترخيص</h2><small>الاسم ده هو اللي بيتكتب على النسخة والترخيص</small></div></div>
+      <div class="row two">
+        <div>
+          <label class="f" for="name">الاسم بالكامل</label>
+          <input type="text" id="name" placeholder="اكتب اسمك كما تحب يظهر على الملف" autocomplete="name">
+          <div class="err" id="errName">اكتب الاسم اللي عايزه على الترخيص.</div>
+        </div>
+        <div>
+          <label class="f" for="shop">اسم المكتبة أو الشركة (اختياري)</label>
+          <input type="text" id="shop" placeholder="اسم المكتبة أو الشركة (اختياري)">
+        </div>
+        <div>
+          <label class="f" for="email">البريد الإلكتروني</label>
+          <input type="email" id="email" placeholder="بريدك الإلكتروني" autocomplete="email" dir="ltr">
+          <div class="err" id="errEmail">اكتب بريد صحيح، عليه بيتبعت الملف والترخيص.</div>
+        </div>
+        <div>
+          <label class="f" for="phone">رقم الموبايل (اختياري)</label>
+          <input type="text" id="phone" placeholder="01xxxxxxxxx" dir="ltr">
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="step-h"><i>٦</i><div><h2>الدفع</h2><small>حوّل الإجمالي اللي فوق، وبعدها ابعت الطلب</small></div></div>
+      <div class="paygrid">
+        <div class="paycard">
+          <h4><i>IP</i> إنستاباي</h4>
+          <p>تحويل فوري من أي بنك مصري.</p>
+          <div class="act"><a class="btn btn-primary" href="#go">روح لنموذج الطلب</a></div>
+        <span class="hint">بيانات الدفع (إنستاباي · أورنج كاش · تحويل بنكي) بنبعتها لك في رسالة خاصة على واتساب بعد ما تبعت الطلب.</span>
+        </div>
+        <div class="paycard">
+          <h4><i>OC</i> أورانج كاش</h4>
+          <p>تحويل من محفظة أورانج كاش أو أي محفظة موبايل.</p>
+          <div class="act"><a class="btn btn-primary" href="#go">روح لنموذج الطلب</a></div>
+          <span class="hint">أورانج كاش: <b dir="ltr" style="unicode-bidi:isolate">01281077545</b><br>بعد التحويل ابعت إيصال التحويل على نفس الرقم على واتساب، واكتب رقم الطلب.</span>
+        </div>
+        <div class="paycard">
+          <h4><i>IN</i> الدفع بالفاتورة</h4>
+          <p>للعميل بره مصر: ابعتلنا على إيميل المتجر وبنبعتلك فاتورة بالطريقة المناسبة.</p>
+          <div class="act"><a class="btn btn-light" href="mailto:maarefa9000@proton.me?subject=%D8%B7%D9%84%D8%A8%20%D9%81%D8%A7%D8%AA%D9%88%D8%B1%D8%A9%20%E2%80%94%20%D9%85%D8%B9%D8%B1%D9%81%D8%A9">اطلب فاتورة على الإيميل</a></div>
+          <span class="hint">بنرد في ساعات العمل، والدفع بيتم بعد ما توصلك الفاتورة.</span>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-teal" type="button" id="go">جهّز الطلب وابعته</button>
+        <a class="btn btn-light" href="/print-license/">شروط الترخيص كاملة</a>
+      </div>
+      <div class="note" id="quoteNote" style="display:none">الكمية دي محتاجة عرض سعر مخصوص. ابعتلنا التفاصيل وهنرد عليك بسعر نهائي قبل أي دفع.</div>
+      <div class="mailbox" id="mailbox">
+        <p class="hint" style="margin:0 0 8px">الطلب اتجهّز. رقم الطلب:</p>
+        <div class="mono"><span id="oid">—</span><button type="button" data-copy="#oid">نسخ</button></div>
+        <div id="payDone" style="display:none;margin:8px 0 12px">
+          <p class="hint" style="margin:0 0 6px"><b>الدفع:</b> بيانات الدفع (إنستاباي · أورنج كاش · تحويل بنكي) بنبعتها لك في رسالة خاصة على واتساب بعد ما تبعت الطلب — اكتب رقم الطلب في الرسالة وهنرد عليك بالبيانات.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" id="sendMail" href="#">ابعت الطلب على الميل</a>
+          <a class="btn btn-teal" id="sendWa" href="#" target="_blank" rel="noopener">ابعته واتساب</a>
+        </div>
+        <p class="hint">اكتب رقم الطلب في ملاحظات التحويل. الملف المختوم — والترخيص لو طلبته — بيوصلوك على البريد خلال ٢٤ ساعة من تأكيد الدفع.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="step-h"><i>٧</i><div><h2>اللي بيوصلك</h2><small>حسب نوع الطلب</small></div></div>
+      <ul class="terms" id="deliverList">
+        <li>نسخة PDF من المنتج في فوتر آخر صفحة منها: رقم الطلب، الاسم اللي كتبته، وسطر «نسخة شخصية لـ[الاسم] — ممنوع إعادة بيع الملف أو توزيعه».</li>
+        <li>عدد النسخ اللي طلبته، كل نسخة بالاسم نفسه وبنفس رقم الطلب.</li>
+        <li>ممنوع إعادة بيع الملف أو توزيعه أو رفعه على أي موقع.</li>
+        <li>الفوتر بيحمل اسم معرفة — ممنوع تغيير التصميم أو إزالة الاسم.</li>
+        <li>لو الملف فيه مشكلة أو مش بيفتح معاك، بنبعتهولك تاني أو نرجّع المبلغ كامل. مفيش استرداد لمجرد تغيير الرأي بعد التسليم.</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">معرفة · محمد عاطف · الجيزة، مصر · <a href="/buy/">صفحة المنتجات</a> · <a href="/print-license/">الترخيص</a></div>
+</footer>
+
+<script>
+(function(){
+  var P={
+    agenda:{name:'أجندة معرفة ٢٠٢٧',pages:'١٤٢',digital:{eg:100,arab:7,intl:8},licEg:[[20,50],[50,35],[100,28],[250,22]],licUsd:[[20,1.95],[50,1.80],[100,1.60],[250,1.40]]},
+    ramadan:{name:'بلانر رمضان ٢٠٢٧',pages:'٤١',digital:{eg:75,arab:4,intl:4},licEg:[[50,15],[100,12],[250,9],[1000,7]],licUsd:[[50,0.9],[100,0.75],[250,0.64],[1000,0.5]]},
+    bundle:{name:'الباقة — الأجندة + بلانر رمضان',pages:'١٤٢ + ٤١',digital:{eg:120,arab:8,intl:9},licEg:null,licUsd:null}
+  };
+  var TIERS=[];  // اتشال: الجملة بقت بسلّم سعر النسخة المعتمد مش بنسبة خصم
+  var CUR={eg:'جنيه',arab:'دولار',intl:'دولار'};
+  var nf=new Intl.NumberFormat('ar-EG',{maximumFractionDigits:2});
+  var $=function(s){return document.querySelector(s);};
+
+  var state={otype:'digital',product:'agenda',region:'eg',qty:0,tierQty:0};
+
+  function money(v,r){ return nf.format(Math.round(v*100)/100)+' '+CUR[r]; }
+  function discountFor(q){ return 0; }
+  // سلّم الجملة المعتمد: سعر النسخة عند كل كمية (نفس أرقام /print-license/ بالحرف)
+  function ladderUnit(q){
+    var p=P[state.product]; if(!p) return null;
+    var usd=(state.region!=='eg');
+    var t=usd?p.licUsd:p.licEg;
+    if(!t) return null;
+    var pick=null;
+    for(var i=0;i<t.length;i++){ if(q>=t[i][0] && (!pick || t[i][0]>pick[0])) pick=t[i]; }
+    return pick?pick[1]:null;
+  }
+
+  function licenseTiers(){
+    var p=P[state.product], usd=(state.region!=='eg');
+    if(state.product==='bundle'){
+      var a=usd?P.agenda.licUsd:P.agenda.licEg, r=usd?P.ramadan.licUsd:P.ramadan.licEg, out=[];
+      a.forEach(function(x){ var m=r.filter(function(y){return y[0]===x[0];})[0]; if(m) out.push([x[0], Math.round((x[1]+m[1])*0.9*100)/100]); });
+      return out.length?out:null;
+    }
+    return usd? p.licUsd : p.licEg;
+  }
+
+  function render(){
+    var isLic=(state.otype==='license');
+    state.region=$('#region').value;
+    $('#countryWrap').style.display=(state.region==='eg')?'none':'block';
+    document.querySelectorAll('#otypes .opt').forEach(function(o){o.classList.toggle('sel',o.getAttribute('data-id')===state.otype);});
+    document.querySelectorAll('#products .opt').forEach(function(o){o.classList.toggle('sel',o.getAttribute('data-id')===state.product);});
+    $('#digitalBox').style.display=isLic?'none':'block';
+    $('#tierBox').style.display=isLic?'block':'none';
+    $('#qtyHint').textContent=isLic?'باقات الترخيص المعتمدة':'نسخة واحدة · الكميات في باقات الترخيص';
+
+    var p=P[state.product], unit, disc, total, warn='', quote=false;
+
+    if(!isLic){
+      // المنتج الرقمي: نسخة واحدة بسعر النسخة. مفيش كمية ولا سلّم خصم رقمي.
+      state.qty=1;
+      var base=p.digital[state.region];
+      unit = base;
+      disc = 0;
+      total = unit;
+      if(state.qty>=1000){ warn='طلبات ١٠٠٠ نسخة وأكثر بتتحول لعرض سعر مخصوص. الرقم اللي فوق تقديري، والسعر النهائي بيتفق عليه قبل الدفع.'; quote=true; }
+    }else{
+      var tiers=licenseTiers();
+      $('#tchips').innerHTML='';
+      if(!tiers){
+        $('#tierNote').textContent='باقات الترخيص للبلد ده بتتحدد بعرض سعر — ابعتلنا الكمية وهنرد عليك.';
+        unit=0; disc=0; total=0; quote=true;
+        warn='مفيش باقة ترخيص جاهزة للبلد والمنتج دول، فبنعمل عرض سعر مخصوص.';
+      }else{
+        if(!tiers.some(function(t){return t[0]===state.tierQty;})) state.tierQty=tiers[0][0];
+        tiers.forEach(function(t){
+          var b=document.createElement('button');
+          b.type='button'; b.setAttribute('data-t',t[0]);
+          b.innerHTML=nf.format(t[0])+' نسخة<small>'+money(t[1],state.region)+' للنسخة</small>';
+          if(t[0]===state.tierQty) b.className='on';
+          b.addEventListener('click',function(){ state.tierQty=t[0]; render(); });
+          $('#tchips').appendChild(b);
+        });
+        var t=tiers.filter(function(x){return x[0]===state.tierQty;})[0];
+        unit=t[1]; disc=0; total=unit*state.tierQty;
+        state.qty=state.tierQty;
+        $('#tierNote').textContent=(state.tierQty>=1000)
+          ? 'الباقة دي ١٠٠٠ نسخة. لو محتاج أكثر، ابعتلنا عرض سعر مخصوص.'
+          : 'الباقة بتشمل شهادة ترخيص باسمك، ومدة ١٢ شهر، ونطاق عالمي.';
+      }
+    }
+
+    $('#sType').textContent=isLic?'ترخيص طباعة وتوزيع':'نسخ رقمية';
+    $('#sProduct').textContent=p.name;
+    $('#sUnit').textContent=unit?money(unit,state.region):'—';
+    $('#sDisc').textContent=isLic?'باقة ترخيص (سعر ثابت للنسخة)':(disc?('خصم '+nf.format(disc*100)+'٪'):'مفيش خصم على النسخ الرقمية');
+    $('#sUnitAfter').textContent=unit?money(unit*(1-disc),state.region):'—';
+    $('#sQty').textContent=isLic?(state.qty?nf.format(state.qty):'—'):'نسخة واحدة';
+    $('#sTotal').textContent=quote?'بعرض سعر':(total?money(total,state.region):'—');
+    $('#sSave').textContent=(!isLic&&disc)?('بتوفير '+money(unit*disc*state.qty,state.region)):'';
+    $('#sWarn').style.display=warn?'block':'none'; $('#sWarn').textContent=warn;
+    $('#go').disabled=quote;
+    $('#go').textContent=quote?'اطلب عرض سعر':'جهّز الطلب وابعته';
+    $('#quoteNote').style.display=quote?'block':'none';
+    document.querySelectorAll('#qchips button').forEach(function(b){b.classList.toggle('on',parseInt(b.getAttribute('data-q'),10)===state.qty);});
+  }
+
+  function readQty(){ var v=parseInt($('#qty').value,10); if(isNaN(v)||v<1) v=0; if(v>100000) v=100000; return v; }
+
+  document.querySelectorAll('input[name=otype]').forEach(function(r){ r.addEventListener('change',function(){ state.otype=r.value; render(); }); });
+  document.querySelectorAll('input[name=product]').forEach(function(r){ r.addEventListener('change',function(){ state.product=r.value; state.tierQty=0; render(); }); });
+  document.querySelectorAll('#qchips button').forEach(function(b){ b.addEventListener('click',function(){ $('#qty').value=b.getAttribute('data-q'); render(); }); });
+  $('#qty').addEventListener('input',render);
+  $('#region').addEventListener('change',function(){ state.tierQty=0; render(); });
+
+  var t=$('#oc-toggle'), box=$('#oc-box');
+  if(t&&box) t.addEventListener('click',function(){ var open=box.classList.toggle('show'); t.setAttribute('aria-expanded',open?'true':'false'); t.textContent=open?'اخفي الرقم':'اضغط لإظهار الرقم'; });
+  function copyText(text,btn){
+    var done=function(){var old=btn.textContent;btn.textContent='اتنسخ';setTimeout(function(){btn.textContent=old;},1600);};
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).then(done,function(){});return;}
+    var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');done();}catch(e){}document.body.removeChild(ta);
+  }
+  document.querySelectorAll('[data-copy]').forEach(function(b){ b.addEventListener('click',function(){ var el=document.querySelector(b.getAttribute('data-copy')); if(el) copyText(el.textContent.trim(),b); }); });
+
+  function orderId(){
+    var d=new Date(), p=function(n){return (n<10?'0':'')+n;};
+    var abc='ABCDEFGHJKLMNPQRSTUVWXYZ23456789', r='';
+    for(var i=0;i<4;i++) r+=abc[Math.floor(Math.random()*abc.length)];
+    return 'MRF-'+String(d.getFullYear()).slice(2)+p(d.getMonth()+1)+p(d.getDate())+'-'+r;
+  }
+
+  $('#go').addEventListener('click',function(){
+    if($('#go').disabled) return;
+    var okName=true, okMail=true, okQty=true;
+    var name=$('#name').value.trim(), shop=$('#shop').value.trim(), email=$('#email').value.trim(), phone=$('#phone').value.trim();
+    if(state.otype==='license' && !state.tierQty) okQty=false;
+    if(name.length<3) okName=false;
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) okMail=false;
+    $('#errName').classList.toggle('show',!okName);
+    $('#errEmail').classList.toggle('show',!okMail);
+    if(!okQty){ alert('اختار باقة الترخيص الأول.'); return; }
+    if(!okName){ $('#name').focus(); return; }
+    if(!okMail){ $('#email').focus(); return; }
+
+    var isLic=(state.otype==='license'), p=P[state.product], unit, total, disc;
+    if(!isLic){ state.qty=1; var base2=p.digital[state.region]; unit=base2; disc=0; total=unit; }
+    else { var t=licenseTiers().filter(function(x){return x[0]===state.tierQty;})[0]; unit=t[1]; disc=0; total=unit*t[0]; state.qty=t[0]; }
+
+    var oid=orderId();
+    var country=(state.region==='eg')?'مصر':($('#country').value.trim()||{arab:'دولة عربية',intl:'دولي'}[state.region]);
+    var lines=[
+      'طلب — معرفة',
+      'رقم الطلب: '+oid,
+      'نوع الطلب: '+(isLic?'ترخيص طباعة وتوزيع':'نسخ رقمية'),
+      'المنتج: '+p.name+' ('+p.pages+' صفحة)',
+      'الكمية: '+nf.format(state.qty)+' نسخة',
+      'البلد: '+country,
+      'سعر النسخة: '+money(unit,state.region),
+      (isLic?'':'الخصم: '+(disc?nf.format(disc*100)+'٪':'بدون')),
+      'الإجمالي: '+money(total,state.region),
+      'الاسم على الملف/الترخيص: '+name,
+      (shop?('اسم المكتبة/الشركة: '+shop):''),
+      'البريد: '+email,
+      (phone?('الموبايل: '+phone):''),
+      '',
+      'هبعت صورة إيصال التحويل في نفس الميل.'
+    ].filter(Boolean);
+    var body=lines.join('\n');
+    $('#oid').textContent=oid;
+    $('#sendMail').href='mailto:maarefa9000@proton.me?subject='+encodeURIComponent('طلب '+(isLic?'ترخيص':'نسخ')+' '+oid)+'&body='+encodeURIComponent(body);
+    $('#sendWa').href='https://wa.me/201281077545?text='+encodeURIComponent(body);
+    $('#mailbox').classList.add('show');
+    if(!window.__payLoaded){
+      window.__payLoaded=true;
+      var pd=document.getElementById('payDone'); if(pd) pd.style.display='block';
+    }
+    $('#mailbox').scrollIntoView({behavior:'smooth',block:'center'});
+  });
+
+  // delivery list depends on order type
+  var licList=[
+    'نسخة PDF من المنتج في فوتر آخر صفحة منها: رقم الطلب، رقم الترخيص، اسم المكتبة، وعدد النسخ، وسطر «ممنوع إعادة بيع الملف الرقمي».',
+    'ترخيص PDF باسمك أو اسم مكتبتك: غير حصري، عالمي، ١٢ شهر، بعدد النسخ المصرح بيها.',
+    'مسموح تطبع وتبيع النسخ المطبوعة. ممنوع إعادة بيع ملف PDF أو توزيعه أو رفعه على أي موقع.',
+    'الفوتر بيحمل اسم معرفة — ممنوع تغيير التصميم أو إزالة الاسم.',
+    'التسليم على البريد الإلكتروني بعد تأكيد التحويل، وخلال ٢٤ ساعة كحد أقصى.'
+  ];
+  var digList=[
+    'نسخة PDF من المنتج في فوتر آخر صفحة منها: رقم الطلب، الاسم اللي كتبته، وسطر «نسخة شخصية لـ[الاسم] — ممنوع إعادة بيع الملف أو توزيعه».',
+    'عدد النسخ اللي طلبته، كل نسخة باسمك وبنفس رقم الطلب.',
+    'ممنوع إعادة بيع الملف أو توزيعه أو رفعه على أي موقع.',
+    'الفوتر بيحمل اسم معرفة — ممنوع تغيير التصميم أو إزالة الاسم.',
+    'التسليم على البريد الإلكتروني بعد تأكيد التحويل، وخلال ٢٤ ساعة كحد أقصى.'
+  ];
+  document.querySelectorAll('input[name=otype]').forEach(function(r){
+    r.addEventListener('change',function(){
+      var l=(r.value==='license')?licList:digList;
+      $('#deliverList').innerHTML=l.map(function(x){return '<li>'+x+'</li>';}).join('');
+    });
+  });
+
+  // preselection من اللينك: /order/?mode=license&product=ramadan&qty=100
+  try{
+    var qs=new URLSearchParams(location.search);
+    var m=qs.get('mode'), pr=qs.get('product'), qq=parseInt(qs.get('qty'),10);
+    if(m==='license'||m==='digital'){ state.otype=m; var ri=document.querySelector('input[name=otype][value='+m+']'); if(ri) ri.checked=true; }
+    if(pr&&P[pr]){ state.product=pr; var rp=document.querySelector('input[name=product][value='+pr+']'); if(rp) rp.checked=true; }
+    if(qq>0){ $('#qty').value=qq; }
+    if(qs.get('region')){ var rg=qs.get('region'); if(['eg','arab','intl'].indexOf(rg)>=0){ $('#region').value=rg; state.region=rg; } }
+    if(m==='license'&&qq>0) state.tierQty=qq;
+  }catch(e){}
+
+  render();
+})();
+</script>
+<script src="/track.js" defer></script>
+</body>
+</html>
